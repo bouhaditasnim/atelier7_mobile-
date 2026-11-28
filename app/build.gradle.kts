@@ -53,4 +53,9 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
     implementation(libs.androidx.lifecycle.livedata.ktx)
+    implementation(libs.retrofit.core)
+    implementation(libs.okhttp.client)
+    implementation(libs.retrofit.converter.gson)
+    debugImplementation(libs.okhttp.logging.interceptor)
+
 }

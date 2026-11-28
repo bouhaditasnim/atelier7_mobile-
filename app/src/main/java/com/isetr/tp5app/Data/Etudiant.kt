@@ -1,7 +1,7 @@
-package com.isetr.tp5app.model
+package com.isetr.tp5app.Data
 
 data class Etudiant(
-    val cin: String,
+    val cin: Int,
     val nom: String,
     val prenom: String,
     val mail: String,
